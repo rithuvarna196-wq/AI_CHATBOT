@@ -1,0 +1,7 @@
+google-genai
+pyttsx3
+SpeechRecognition
+python-dotenv
+pyinstaller
+sounddevice
+numpy

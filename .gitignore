@@ -1,0 +1,14 @@
+# API Keys and secrets
+.env
+
+# Python cache and byte-compiled files
+__pycache__/
+*.pyc
+
+# Virtual environments (if you use them)
+venv/
+.venv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
